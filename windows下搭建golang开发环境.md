@@ -1,9 +1,8 @@
 
-<br>
- 1. 下载对应操作系统的版本并安装，如 windows-64位版本。
+
+1. 下载对应操作系统的版本并安装，如 windows-64位版本。 
     https://studygolang.com/dl/golang/go1.12.1.windows-amd64.msi
-
-
+ 
 2. 打开此MSI文件 根据提示进行。默认情况下，该安装程序会将Go放置在 c:\Go 目录中。
    此安装程序自动配置了GOROOT、GOBIN两个环境变量。
    ```text
