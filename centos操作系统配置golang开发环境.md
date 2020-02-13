@@ -33,7 +33,7 @@
     ```text
     go version
     ```
-   出现 `go version go1.12 windows/amd64` 则安装成功
+   出现 `go version go1.12` 则安装成功
          
 5. 执行下面命令下载 masterlab_socket 源码并编译运行,
     ```
