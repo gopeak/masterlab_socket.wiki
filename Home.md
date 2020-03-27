@@ -1,2 +1,3 @@
-   * Windows 安装示例 [windows下搭建golang开发环境](windows下搭建golang开发环境)
-   * Linux 安装示例 [centos操作系统配置golang开发环境](centos操作系统配置golang开发环境)
+   * Windows 安装示例 [windows安装golang环境](windows安装golang环境)  
+   * Centos安装示例 [centos安装golang环境](centos安装golang环境)  
+   * Ubuntu安装示例 [ubuntu安装golang环境](ubuntu安装golang环境)
