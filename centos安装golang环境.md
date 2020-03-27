@@ -1,22 +1,21 @@
 
 
-
-
 >  golang的国内下载地址 https://studygolang.com/dl
 
 1. 下载centos系统所用的版本
     ```text
-     wget https://studygolang.com/dl/golang/go1.12.1.linux-arm64.tar.gz
+     wget https://studygolang.com/dl/golang/go1.14.1.linux-amd64.tar.gz
     ```
 2. 解压并创建工作目录
    ```text
-   tar -zxf go1.12.1.linux-arm64.tar.gz -C /usr/local/src
+   tar -zxf go1.14.1.linux-amd64.tar.gz
+   sudo mv go /usr/local/
    mkdir /home/gopath
    ```
     
 3. 设置环境变量,修改 `/etc/profile` 文件,添加
     ```text
-    export GOROOT=/usr/local/src/go 
+    export GOROOT=/usr/local/go 
     export GOBIN=$GOROOT/bin
     export GOPKG=$GOROOT/pkg/tool/linux_amd64 
     export GOARCH=amd64
@@ -33,7 +32,7 @@
     ```text
     go version
     ```
-   出现 `go version go1.12` 则安装成功
+   出现 `go version go1.14.1 linux/amd64` 则安装成功
          
 5. 执行下面命令下载 masterlab_socket 源码并编译运行,
     ```
@@ -46,6 +45,12 @@
    ./masterlab_socket
     ```
 
- 6. good luck ~~
+ 6. 相关命令  
+    ```
+    启动命令： ./masterlab_scoket start
+    后台运行： ./masterlab_scoket start -d
+    停止后台进程：./masterlab_scoket stop
+    指定配置文件：./masterlab_scoket start start -c /xxx/config.toml
+    ```
 
  
