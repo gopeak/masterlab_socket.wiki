@@ -33,11 +33,11 @@
     export GOPATH=/home/gopath
     export PATH=$PATH:$GOBIN:$GOPKG:$GOPATH/bin
     ```
-    再执行
+    再执行命令  
     ```text
      source /etc/profile 
     ```
-    命令使新的环境变量生效  
+    使新的环境变量生效  
 
  
 4. 检查安装是否成功，打开命令行程序，输入
