@@ -38,7 +38,7 @@
     ```
     cd /home/gopath
     mkdir /home/gopath/src
-    cd /home/gopathsrc
+    cd /home/gopath/src
     git clone https://github.com/gopeak/masterlab_socket.git
     cd masterlab_socket
     go build
