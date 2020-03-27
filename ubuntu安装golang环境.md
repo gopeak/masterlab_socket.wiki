@@ -55,9 +55,10 @@
     sudo git clone https://github.com/gopeak/masterlab_socket.git
     cd masterlab_socket
     go build
-    # 如果出现 permission denied 错误，执行以下命令
+    # 如果出现 permission denied 错误，执行以下任意一条命令
     sudo chmod -R 777 ./
     sudo chown -R 当前用户名:当前用户名 ./
+    # 再次编译
     go build
     ```
 6. 相关命令
