@@ -13,7 +13,11 @@
    mkdir /home/gopath
    ```
     
-3. 设置环境变量,修改 `/etc/profile` 文件,添加
+3. 设置环境变量,修改 `/etc/profile` 文件  
+    ```text
+     sudo vi /etc/profile
+    ```
+    在末尾添加
     ```text
     export GOROOT=/usr/local/go 
     export GOBIN=$GOROOT/bin
@@ -24,7 +28,7 @@
     export PATH=$PATH:$GOBIN:$GOPKG:$GOPATH/bin
     ```
     再执行
-     ```text
+    ```text
      source /etc/profile 
     ```
     命令使新的环境变量生效
