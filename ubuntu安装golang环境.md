@@ -19,13 +19,26 @@
    sudo mkdir /home/gopath
    ```
     
-3. 设置环境变量,修改 `.bashrc` 文件,添加
+3. 设置环境变量,修改 `/etc/profile` 文件  
     ```text
-    export GOROOT=/usr/local/go   
-    export GOPATH=$HOME/gopath   
-    export GOBIN=$GOPATH/bin 
-    export PATH=$GOPATH:$GOBIN:$GOROOT/bin:$PATH 
+     sudo vi /etc/profile
     ```
+    在末尾添加
+    ```text
+    export GOROOT=/usr/local/go 
+    export GOBIN=$GOROOT/bin
+    export GOPKG=$GOROOT/pkg/tool/linux_amd64 
+    export GOARCH=amd64
+    export GOOS=linux
+    export GOPATH=/home/gopath
+    export PATH=$PATH:$GOBIN:$GOPKG:$GOPATH/bin
+    ```
+    再执行
+    ```text
+     source /etc/profile 
+    ```
+    命令使新的环境变量生效  
+
  
 4. 检查安装是否成功，打开命令行程序，输入
     ```text
