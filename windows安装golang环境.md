@@ -27,9 +27,9 @@
      
 5. 执行下面命令下载 masterlab_socket 源码并编译运行,
     ```
-    cd c:/gopath
-    mkdir c:/gopath/src
-    cd c:/gopath/src
+    cd c:\gopath
+    mkdir c:\gopath\src
+    cd c:\gopath\src
     git clone https://github.com/gopeak/masterlab_socket.git
     cd masterlab_socket
     
