@@ -21,17 +21,25 @@
      
 4. 执行下面命令下载 masterlab_socket 源码并编译运行,
     ```
-    cd c:\gopath
-    mkdir c:\gopath\src
-    cd c:\gopath\src
+    # 进入golang的工作目录
+    cd %USERPROFILE%\go
+
+    # 下载代码
     go get  github.com/gopeak/masterlab_socket 
     # 如果网路很慢，可直接下载 https://github.com/gopeak/masterlab_socket/archive/master.zip 
-    cd masterlab_socket
     
+    # 执行编译
+    cd masterlab_socket
     go build
    
     ```
-
+ 5. 相关命令
+    ```
+    启动命令： masterlab_scoket start
+    后台运行： masterlab_scoket start -d
+    停止后台进程：masterlab_scoket stop
+    指定配置文件：masterlab_scoket start start -c /xxx/config.toml
+    ```
  6. good luck ~~
 
 
