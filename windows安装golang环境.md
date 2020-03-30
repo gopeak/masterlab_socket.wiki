@@ -23,11 +23,12 @@
     ```
     # 进入golang的工作目录
     mkdir %USERPROFILE%\go
-    cd %USERPROFILE%\go
+    mkdir %USERPROFILE%\go\src
+    cd %USERPROFILE%\go\src
 
     # 下载代码
     go get  github.com/gopeak/masterlab_socket 
-    # 如果网路很慢，可直接下载 https://github.com/gopeak/masterlab_socket/archive/master.zip 
+    # 如果网速很慢，可直接下载 https://github.com/gopeak/masterlab_socket/archive/master.zip 
     
     # 执行编译
     cd masterlab_socket
