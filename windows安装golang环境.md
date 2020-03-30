@@ -27,7 +27,7 @@
     cd %USERPROFILE%\go\src
 
     # 下载代码
-    go get  github.com/gopeak/masterlab_socket 
+    git clone git@github.com:gopeak/masterlab_socket.git 
     # 如果网速很慢，可直接下载 https://github.com/gopeak/masterlab_socket/archive/master.zip 
     
     # 执行编译
